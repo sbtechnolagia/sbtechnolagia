@@ -8,10 +8,10 @@
   <a href="mailto:sbtechnolagia@gmail.com">
     <img src="https://img.shields.io/badge/Email-sbtechnolagia%40gmail.com-120533?style=flat-square&logo=gmail&logoColor=FFFFFF" alt="Email" />
   </a>
-  <a href="https://github.com/sbtechnolagia-pixel?tab=repositories">
+  <a href="https://github.com/sbtechnolagia?tab=repositories">
     <img src="https://img.shields.io/badge/Projects-GitHub_Repositories-0235D4?style=flat-square&logo=github&logoColor=FFFFFF" alt="Repositories" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=sbtechnolagia-pixel&style=flat-square&color=7B0CDD&label=Profile+Views" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=sbtechnolagia&style=flat-square&color=7B0CDD&label=Profile+Views" alt="Profile Views" />
 </p>
 
 ---
@@ -49,7 +49,7 @@ I build clean, reliable software solutions across the full stack — from **Pyth
 <table>
   <tr>
     <td>
-      <a href="https://github.com/sbtechnolagia-pixel/seedr-cloud-bot"><strong>seedr-cloud-bot</strong></a><br />
+      <a href="https://github.com/sbtechnolagia/seedr-cloud-bot"><strong>seedr-cloud-bot</strong></a><br />
       Automated Python worker that monitors Seedr cloud storage, streams completed files to Google Drive via resumable webhook uploads, and cleans up processed items — packaged with Docker & Flask health checks.
       <br /><br />
       <sub><code>Python</code> &nbsp; <code>Flask</code> &nbsp; <code>Docker</code> &nbsp; <code>Automation</code> &nbsp; <code>Google Drive</code></sub>
@@ -62,8 +62,8 @@ I build clean, reliable software solutions across the full stack — from **Pyth
 ### GitHub Overview
 
 <p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=sbtechnolagia-pixel&show_icons=true&hide_border=true&bg_color=F8F6FF&title_color=0235D4&icon_color=7B0CDD&text_color=120533&ring_color=7B0CDD" alt="GitHub Stats" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sbtechnolagia-pixel&layout=compact&hide_border=true&bg_color=F8F6FF&title_color=0235D4&text_color=120533" alt="Top Languages" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=sbtechnolagia&show_icons=true&hide_border=true&bg_color=F8F6FF&title_color=0235D4&icon_color=7B0CDD&text_color=120533&ring_color=7B0CDD" alt="GitHub Stats" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sbtechnolagia&layout=compact&hide_border=true&bg_color=F8F6FF&title_color=0235D4&text_color=120533" alt="Top Languages" />
 </p>
 
 ---
